@@ -15,15 +15,15 @@
   
 ## ⭐ Tag cloud:  
   
-[css](https://github.com/topics/css?s=updated),
-[html](https://github.com/topics/html?s=updated),
-[javascript](https://github.com/topics/javascript?s=updated),
-[static-site](https://github.com/topics/static-site?s=updated),
-[personal-website](https://github.com/topics/personal-website?s=updated),
-[website](https://github.com/topics/website?s=updated),
-[example](https://github.com/topics/example?s=updated),
-[example](https://github.com/topics/example?s=updated),
-[example](https://github.com/topics/example?s=updated),
+[css](https://github.com/topics/css/),
+[html](https://github.com/topics/html/),
+[javascript](https://github.com/topics/javascript/),
+[static-site](https://github.com/topics/static-site/),
+[personal-website](https://github.com/topics/personal-website/),
+[website](https://github.com/topics/website/),
+[example](https://github.com/topics/example/),
+[example](https://github.com/topics/example/),
+[example](https://github.com/topics/example/),
   
 ---
   

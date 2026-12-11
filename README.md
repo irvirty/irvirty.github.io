@@ -21,10 +21,3 @@ Main: © 2025 Irvirty, license: CC BY-SA 4.0
 ## 💾 Download:
   
 [Download ZIP](https://github.com/irvirty/irvirty.github.io/archive/refs/heads/main.zip)
-
-
-
-<!--
-Tags backup:
-javascript, css, html, github-pages, website,  static-site,
--->

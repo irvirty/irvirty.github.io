@@ -388,7 +388,7 @@ document.getElementById("footer").innerHTML = `
 
 <br>
 
-<span class="op inlineBlock padding" style="padding-right: 0; padding-left: 0;" title="update"><!--2025-->© 2027 ${conf["confUsernameUpper"]}, License:</span> 
+<span class="op inlineBlock padding" style="padding-right: 0; padding-left: 0;"><!--2025-->© <span id="footerYear">2027</span> ${conf["confUsernameUpper"]}, License:</span> 
 <a class="brand inlineBlock padding" style="padding-left: 0;" rel="license" title="Main license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
 <span class="op gray">|</span>
 
@@ -401,6 +401,8 @@ document.getElementById("footer").innerHTML = `
 
 `;
 }
+
+document.getElementById("footerYear").innerHTML = new Date().getFullYear();
 
  let mFooterNavLinksPrint = `<a class="brand" href="/" title="Home page">home</a> `;
  let mFooterNavLinksUrl = "";

@@ -11,20 +11,6 @@
 > [!IMPORTANT]
 > - The Google analytics ID is in the file "/js/main.js", it works if accept the cookie (you can replace with your ID).  
   
---- 
-  
-## ⭐ Tag cloud:  
-  
-[css](https://github.com/topics/css/),
-[html](https://github.com/topics/html/),
-[javascript](https://github.com/topics/javascript/),
-[static-site](https://github.com/topics/static-site/),
-[personal-website](https://github.com/topics/personal-website/),
-[website](https://github.com/topics/website/),
-[example](https://github.com/topics/example/),
-[example](https://github.com/topics/example/),
-[example](https://github.com/topics/example/),
-  
 ---
   
 ## 🧾 License:  
